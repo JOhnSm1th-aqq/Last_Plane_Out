@@ -1,0 +1,12 @@
+packages:
+  - shared
+  - server
+  - client
+
+onlyBuiltDependencies:
+  - esbuild
+  - msgpackr-extract
+
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: true

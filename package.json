@@ -1,0 +1,13 @@
+{
+  "name": "last-plane-out",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/postprocessing": "^3.2.2",
+    "postprocessing": "^6.39.6"
+  }
+}
